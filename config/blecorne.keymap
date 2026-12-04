@@ -57,10 +57,10 @@
             nav {
                 display-name = "NAV";
                 bindings = <
-&trans      &kp LGUI   &trans    &trans    &trans     &trans    &kp PG_UP  &kp LC(LS(TAB))  &kp UP    &kp LC(TAB)  &trans  &trans
-&kp CAPS    &kp TAB    &trans    &trans    &trans     &trans    &kp PG_DN  &kp LEFT         &kp DOWN  &kp RIGHT    &trans  &kp DEL
-&trans      &trans     &trans    &trans    &trans     &trans    &trans     &trans           &trans    &trans       &trans  &trans
-                                 &trans    &kp LALT   &trans    &trans     &trans           &trans
+&trans      &kp LGUI   &trans    &trans    &trans     &trans      &kp PG_UP  &kp LC(LS(TAB))  &kp UP    &kp LC(TAB)  &trans  &trans
+&kp CAPS    &kp TAB    &trans    &trans    &trans     &trans      &kp PG_DN  &kp LEFT         &kp DOWN  &kp RIGHT    &trans  &kp DEL
+&trans      &trans     &trans    &trans    &trans     &trans      &trans     &trans           &trans    &trans       &trans  &trans
+                                 &trans    &kp LALT   &kp RCTRL   &trans     &trans           &trans
                 >;
             };
 
