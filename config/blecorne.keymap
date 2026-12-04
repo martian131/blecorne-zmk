@@ -47,20 +47,20 @@
             base {
                 display-name = "BASE";
                 bindings = <
-&kp LGUI    AS(Q)   AS(W)   AS(E)   AS(R)       AS(T)       AS(Y)      AS(U)     AS(I)     AS(O)   AS(P)     &kp BSPC
-&kp TAB     AS(A)   AS(S)   AS(D)   AS(F)       AS(G)       AS(H)      AS(J)     AS(K)     AS(L)   AS(SEMI)  AS(SQT)
-&kp LCTRL   AS(Z)   AS(X)   AS(C)   AS(V)       AS(B)       AS(N)      AS(M)     AS(COMMA) AS(DOT) AS(FSLH)  &kp ESC
-                            &mo 2   &kp LSHFT   &kp ENTER   &kp SPACE  &kp LALT  &mo 1
+&kp LGUI    AS(Q)   AS(W)   AS(E)   AS(R)       AS(T)       AS(Y)      AS(U)      AS(I)     AS(O)   AS(P)     &kp BSPC
+&kp TAB     AS(A)   AS(S)   AS(D)   AS(F)       AS(G)       AS(H)      AS(J)      AS(K)     AS(L)   AS(SEMI)  AS(SQT)
+&kp LCTRL   AS(Z)   AS(X)   AS(C)   AS(V)       AS(B)       AS(N)      AS(M)      AS(COMMA) AS(DOT) AS(FSLH)  &kp ESC
+                            &mo 2   &kp LSHFT   &kp ENTER   &kp SPACE  &kp LCTRL  &mo 1
                 >;
             };
 
             nav {
                 display-name = "NAV";
                 bindings = <
-&trans      &trans    &trans    &trans    &trans    &trans    &kp PG_UP  &kp LC(LS(TAB))  &kp UP    &kp LC(TAB)  &trans  &trans
-&kp CAPS    &trans    &trans    &trans    &trans    &trans    &kp PG_DN  &kp LEFT         &kp DOWN  &kp RIGHT    &trans  &kp DEL
-&trans      &trans    &trans    &trans    &trans    &trans    &trans     &trans           &trans    &trans       &trans  &trans
-                                &trans    &trans    &trans    &trans     &trans           &trans
+&trans      &kp LGUI   &trans    &trans    &trans     &trans    &kp PG_UP  &kp LC(LS(TAB))  &kp UP    &kp LC(TAB)  &trans  &trans
+&kp CAPS    &kp TAB    &trans    &trans    &trans     &trans    &kp PG_DN  &kp LEFT         &kp DOWN  &kp RIGHT    &trans  &kp DEL
+&trans      &trans     &trans    &trans    &trans     &trans    &trans     &trans           &trans    &trans       &trans  &trans
+                                 &trans    &kp LALT   &trans    &trans     &trans           &trans
                 >;
             };
 
